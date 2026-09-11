@@ -1,6 +1,6 @@
 task:indicateAll_NoDocInPreCommentInFiles
     // /callerProjectId=RSG2
-    // /srcRoot="./../../RSGallery2_J4"
+    // /srcRoot="./../../RSGallery2_J4/src"
 /srcRoot="e:\wamp64\www\joomla5x\components\com_rsgallery2"
 	// /isNoRecursion=true
 /includeExt="php"

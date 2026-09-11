@@ -1,6 +1,6 @@
 task:createNamespace
 	// /callerProjectId=RSG2
-/srcRoot="./../../RSGallery2_J4"
+/srcRoot="./../../RSGallery2_J4/src"
 	// /isNoRecursion=true
 /includeExt="php"
 	// /excludeFolderList=excluded

@@ -1,9 +1,9 @@
 @ECHO OFF
-REM formatAll_ini_Lines_log.bat
+REM formatAll_ini_Lines_logOnly.bat
 REM
 CLS
 
-ECHO PHP doFileTasksCmd.php formatAll_ini_Lines_log.tsk
+ECHO PHP doFileTasksCmd.php formatAll_ini_Lines_logOnly.tsk
 ECHO.
 
 REM Path for calling
@@ -35,8 +35,8 @@ ECHO.
 pushd  ..\..\buildExtension\src
 ECHO Path: %cd% 
 
-echo --- "%ExePath%php.exe" doFileTasksCmd.php -f ../../RSGallery2_J4_Dev/.cleanPHP/formatAll_ini_Lines_log.tsk %1
-"%ExePath%php.exe" doFileTasksCmd.php -f ../../RSGallery2_J4_Dev/.cleanPHP/formatAll_ini_Lines_log.tsk %1
+echo --- "%ExePath%php.exe" doFileTasksCmd.php -f ../../RSGallery2_J4_Dev/.cleanPHP/formatAll_ini_Lines_logOnly.tsk %1
+"%ExePath%php.exe" doFileTasksCmd.php -f ../../RSGallery2_J4_Dev/.cleanPHP/formatAll_ini_Lines_logOnly.tsk %1
 
 popd
 
