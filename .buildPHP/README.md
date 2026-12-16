@@ -16,7 +16,7 @@ The batches accept option -s, -s, -f, -r, -m which changes the version in the ma
 
 	-d develop     No change in Version
 	-s step        Change version part 0.0.0.x
-	-f build_fix   Change version part 0.0.x´0
+	-f build_fix   Change version part 0.0.x.0
 	-r release     Change version part 0.x.0.0
 	-m major       Change version part x.0.0.0
 
@@ -36,5 +36,8 @@ Following flag defines a prefix inside the resulting filename. A prefix can be o
 
 Resulting zip name follows schema: 
 ```<projectname\>.<prefix>.<version>_<date>.zip```
-example: ```joomgallery.raw.4.0.1_20250429.zip```
+examples: 
+```rsgallery2.api.5.1.2.14_20260330.zip```
+```rsgallery2.5.3.3_20261216.zip```
+```plg_webservices_rsgallery2.5.0.0.4_20261117.zip```
 
