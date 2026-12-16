@@ -27,7 +27,7 @@ if "%2" NEQ "" (
 
 REM --- transformation -------------------------------
 
-@echo Transform all *.tsk files to *.http file format 
+@echo Transform all *.tsk files to curl *.bat command file format 
 @echo.
 
 REM Call transformation on each matching file
@@ -59,5 +59,8 @@ REM if not exist %1\nul goto :EOF
 SET NO_PAUSE=true
 CALL _task2curlCommand.bat %1 %dstPath%
 SET NO_PAUSE=
+
+REM pause
+REM       exit /b 99
 
 goto :EOF

@@ -14,7 +14,7 @@ task:createNamespace
 /extensionType=component
 /extensionName=Rsgallery2
 	// /rootPath=e:\wamp64\www\joomla5x
-/rootPath=d:\Entwickl\2025\_gitHub\RSGallery2_J4\
+/rootPath=d:\Entwickl\2026\_gitHub\RSGallery2_J4\src\
 
 /isCompare=true
 	// /isForce=true

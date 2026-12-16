@@ -80,8 +80,8 @@ ECHO command
 REM ./libraries/vendor/bin/phpcs --extensions=php -p --standard=ruleset.xml
 REM d:\Entwickl\2025\_gitHub\joomla-cms\ruleset.xml 
 
-@REM ECHO "C:\Users\finnern\AppData\Roaming\Composer\vendor\bin\phpcs.bat" --extensions=php -p --standard=d:\Entwickl\2025\_gitHub\joomla-cms\ruleset.xml d:\Entwickl\2025\_gitHub\RSGallery2_J4
-@REM "C:\Users\finnern\AppData\Roaming\Composer\vendor\bin\phpcs.bat" --extensions=php -p --standard=d:\Entwickl\2025\_gitHub\joomla-cms\ruleset.xml d:\Entwickl\2025\_gitHub\RSGallery2_J4
+@REM ECHO "C:\Users\finnern\AppData\Roaming\Composer\vendor\bin\phpcs.bat" --extensions=php -p --standard=d:\Entwickl\2025\_gitHub\joomla-cms\ruleset.xml d:\Entwickl\2026\_gitHub\RSGallery2_J4
+@REM "C:\Users\finnern\AppData\Roaming\Composer\vendor\bin\phpcs.bat" --extensions=php -p --standard=d:\Entwickl\2025\_gitHub\joomla-cms\ruleset.xml d:\Entwickl\2026\_gitHub\RSGallery2_J4
 @REM "C:\Users\finnern\AppData\Roaming\Composer\vendor\bin\phpcs.bat" --help
 
 ECHO "C:\Users\finnern\AppData\Roaming\Composer\vendor\bin\phpcs.bat" %CmdArgs% %searchPath%
