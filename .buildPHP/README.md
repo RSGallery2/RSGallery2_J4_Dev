@@ -12,7 +12,7 @@ It uses a configuration file (*.tsk) to assign all the needed variables
 For example 
 ```"%ExePath%php.exe" buildExtensionCmd.php -f ../../joomGallery_fith_dev/.buildPHP/build.tsk %OptionFile%```
 
-The batches accept option -s, -s, -f, -r, -m which changes the version in the manifest file.
+The batches accept option -d, -s, -f, -r, -m which changes the version in the manifest file.
 
 	-d develop     No change in Version
 	-s step        Change version part 0.0.0.x
